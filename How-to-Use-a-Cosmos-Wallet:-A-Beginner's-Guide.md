@@ -6,6 +6,7 @@ The Cosmos Hub (ATOM) can also facilitate connections through bridges with other
 
 You’ll need a reliable and compatible wallet to hold your assets and explore the Cosmos ecosystem. In this guide, I’ll walk you through setting up and using a Cosmos wallet.
 ![image](https://github.com/Toluajet/Technical-writing/blob/main/Cosmos.jpeg)
+
 ## What is a Cosmos Wallet?
 
 A Cosmos wallet lets you interact with the Cosmos blockchain and manage your holdings. It serves as a gateway to access and participate in the Cosmos ecosystem, enabling you to manage your ATOM tokens plus other native assets and engage in various activities within the network.
@@ -22,6 +23,8 @@ Keplr is an extension for Chrome, Firefox, and Edge, or you can download the mob
 1. Visit https://www.keplr.app/download 
 1. Click on your browser name to go to the download page. 
 1. For Chrome, select Add to Chrome to download the extension 
+
+![Screenshot 2024-03-08 at 4 31 31 PM](https://github.com/Toluajet/Technical-writing/assets/168820330/cd36b262-8836-484a-96bb-c0f9458e9ab3)
 
 Once your download is complete, the next step is to set up a wallet; you’ll need to do this before you can use Keplr. For this step, you have three options: 
 
