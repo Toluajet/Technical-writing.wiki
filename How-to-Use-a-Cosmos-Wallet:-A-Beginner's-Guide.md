@@ -5,7 +5,7 @@ If you’re interested in entering the DeFi ecosystem on an interoperable blockc
 The Cosmos Hub (ATOM) can also facilitate connections through bridges with other blockchains, such as Bitcoin and Ethereum. This unique design positions it as an effective approach to the challenges within the blockchain and DeFi space.
 
 You’ll need a reliable and compatible wallet to hold your assets and explore the Cosmos ecosystem. In this guide, I’ll walk you through setting up and using a Cosmos wallet.
-
+![image](https://github.com/Toluajet/Technical-writing/blob/main/Cosmos.jpeg)
 ## What is a Cosmos Wallet?
 
 A Cosmos wallet lets you interact with the Cosmos blockchain and manage your holdings. It serves as a gateway to access and participate in the Cosmos ecosystem, enabling you to manage your ATOM tokens plus other native assets and engage in various activities within the network.
@@ -25,7 +25,24 @@ Keplr is an extension for Chrome, Firefox, and Edge, or you can download the mob
 
 Once your download is complete, the next step is to set up a wallet; you’ll need to do this before you can use Keplr. For this step, you have three options: 
 
-* Create a new wallet – if you don’t have existing wallet, this option allows you to create a new wallet. You should get 12-word phrases (mnemonic phrases); this is your wallet’s seed phrases. The mnemonic phrase is very important to your wallet security as it encodes your private key; save this in a secure place. The next page will ask you to input your mnemonic phrase to confirm your wallet's creation.
+* Create a new wallet – if you don’t have an existing wallet, this option allows you to create a new wallet. You should get 12-word phrases (mnemonic phrases); this is your wallet’s seed phrases. The mnemonic phrase is very important to your wallet security as it encodes your private key; save this in a secure place. The next page will ask you to input your mnemonic phrase to confirm your wallet's creation.
  
 * Import an existing wallet: If you have an existing wallet, such as a Metamask or Phatom wallet, you can integrate it into your Keplr account. Choose “Import an Existing Wallet” to do this. You’ll need the wallet's mnemonic phrase to integrate it into Keplr. After you have input your seed phrase in order, your existing wallet information is imported into your new Keplr Wallet. 
+
+## How to Secure Your Keplr Wallet 
+
+Your Keplr wallet is a decentralized wallet, meaning that you’re in charge of securing your wallet and assets. So, if you lose your key (Mnemonic phrase) or get scammed, the Keplr team can’t help recover your assets. Since you’re in charge of protecting your wallet from scams and malicious actors. 
+
+Here are some tips to protect your wallet and safeguard your assets. 
+
+* Start with a Strong Password: You’ll need to choose a password for the wallet on your device when setting up your Keplr wallet. This password acts as the lock to your wallet on your device so you need a strong wallet. You want to avoid simple guessable passwords like your birthday or name. Instead, go for a strong password that is several characters long and combines uppercase and lowercase letters, numbers, and special characters. This way you can reduce the risk of unauthorized access to your wallets and attacks. 
+
+* Enable Two-Factor Authentication (2FA): 2FAs add a layer of security to protect your wallet from unauthorized access by requiring an additional verification form. So, when you set up a 2FA, you’ll need a code from another device or app to complete transactions. This code can be sent to your email, phone number, or app, depending on the type of authentication you set up. This makes it more difficult to hack into your wallet.
+
+* Backup Your Mnemonic Phrase (Seed Phrase) in a Safe Place: Your Mnemonic Phrase is the 12 random words you get when opening your wallet. These random words encode your wallet and is a crucial part of your wallet’s security. It is what you need to recover your wallet if you forget your password or lose access to your device. The best practice is to store your Mnemonic Phrase in a safe offline location like a paper or journal. You must also guard your phrase diligently, as anyone can access your wallet with your seed phrase and move your asset. 
+
+* Keep Your Software Updated: Ensure you are using the latest version of the Keplr wallet software. Developers regularly release updates to fix security vulnerabilities and improve the overall stability and functionality of the wallet. Keep your wallet software updated to benefit from the latest security features and enhancements.
+
+
+
 
