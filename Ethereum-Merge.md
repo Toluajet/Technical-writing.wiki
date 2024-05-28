@@ -1,4 +1,4 @@
-# Everything You need to Know About the Ethereum Merge
+# Everything You Should Know About the Ethereum Merge
 
 It is the final countdown!!!
 
@@ -53,13 +53,12 @@ The problem is that this process consumes a lot of power and produces tons of ca
 
 Currently, Ethereum consumes up to 112TWh/yr worth of power, comparable to the yearly energy consumption of the Netherlands. The carbon footprint is at 53 MT/yr, similar to the carbon footprint of Hong Kong. 
 
-![image](https://github.com/Toluajet/Technical-writing/assets/168820330/a181a32f-2580-450b-bdc8-6c1d867a9665)
-
 The process is energy-intensive and expensive, requiring miners to have sophisticated and costly hardware because of the competition.  
 
 By moving to a Proof-of-stake consensus, the Ethereum network eliminates energy-intensive mining. The Beacon Chain, a Proof-of-Stake layer, will replace Genesis and switch out miners for validators. 
 
 Estimation suggests that after the Merge, the Ethereum network will reduce its energy consumption by 99.95%, reducing the energy consumption to 0.01TWh/yr. 
+
 
 ### What is the Beacon Chain? 
 
